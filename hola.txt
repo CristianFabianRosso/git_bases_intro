@@ -1,1 +1,1 @@
-"Hola Git" 
+Este archivo es un texto de ejemplo
